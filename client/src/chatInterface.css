@@ -1,0 +1,72 @@
+.chat-container {
+  width: 100%;
+  max-width: 400px;
+  height: 500px;
+  margin: 40px auto;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  padding-right: 4px;
+}
+
+.chat-bubble {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  max-width: 75%;
+  border-radius: 12px;
+  font-size: 14px;
+  max-width: 75%;
+}
+
+.chat-bubble.bot {
+  background-color: #8EC5FF;
+  align-self: flex-start;
+   max-width: 75%; 
+  color: black;
+}
+
+.chat-bubble.user {
+  background-color: white;
+  align-self: flex-end;
+  color: black;
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: white;
+  color : black
+}
+
+.send-button {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.send-button:hover {
+  background-color: #0056b3;
+}
